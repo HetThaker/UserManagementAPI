@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "ohwCd/D4R20=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Het\\Desktop\\UserManagementAPI\\UserManagementAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Het\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.9\\microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "C:\\Users\\Het\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
